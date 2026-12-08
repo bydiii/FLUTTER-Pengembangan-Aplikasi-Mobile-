@@ -17,11 +17,17 @@ class StatelessPage extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Heading(text: 'Hello World!'),
+              SizedBox(height: 16),
+              Text(
+                'Buku yang dibaca : 1',
+                style: TextStyle(fontSize: 28),
+                textAlign: TextAlign.center,
+              ),
               SizedBox(height: 12),
               Text(
-                'Ini adalah contoh Stateless Widget.\nTampilannya statis dan tidak berubah selama layar aktif.',
+                'StatelessWidget bersifat statis dan nilainya tidak berubah selama layar aktif.',
                 textAlign: TextAlign.center,
-                style: TextStyle(fontSize: 16),
+                style: TextStyle(fontSize: 15, color: Colors.black54),
               ),
             ],
           ),
@@ -31,7 +37,6 @@ class StatelessPage extends StatelessWidget {
   }
 }
 
-// Custom StatelessWidget sesuai contoh di Modul 13
 class Heading extends StatelessWidget {
   final String text;
 

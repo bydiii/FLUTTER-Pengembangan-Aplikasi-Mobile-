@@ -1,17 +1,26 @@
-# modul13_praktikum
+# Flutter UI Fundamentals — Tourist Destination App
 
-A new Flutter project.
+Aplikasi mobile berbasis **Flutter** yang mengimplementasikan dasar-dasar pembuatan tampilan (_UI layouting_), navigasi antarhalaman, serta pengelolaan _state_ (`StatelessWidget` dan `StatefulWidget`).
 
-## Getting Started
+## Fitur Utama
 
-This project is a starting point for a Flutter application.
+- **Menu Navigasi (`main.dart`):** Berpindah antarhalaman menggunakan `Navigator.push`.
+- **Stateless Widget (`stateless_page.dart`):** Menampilkan tampilan statis menggunakan komponen bawaan dan custom widget (`Heading`).
+- **Stateful Widget (`stateful_page.dart`):** Mengubah ukuran teks secara dinamis saat tombol ditekan menggunakan `setState()`.
+- **Detail Tempat Wisata (`detail_wisata_page.dart`):** Halaman informasi destinasi **Kawah Putih Ciwidey** dengan tata letak _scrollable_ dan tombol **Favorit** interaktif.
 
-A few resources to get you started if this is your first Flutter project:
+## Teknologi yang Digunakan
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- **Framework:** Flutter
+- **Bahasa:** Dart
+- **UI:** Material Design 3
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Struktur Folder (`lib/`)
+
+```text
+lib/
+├── main.dart                 # Halaman utama & menu navigasi
+├── stateless_page.dart       # Contoh StatelessWidget
+├── stateful_page.dart        # Contoh StatefulWidget
+└── detail_wisata_page.dart   # Halaman detail tempat wisata
+```

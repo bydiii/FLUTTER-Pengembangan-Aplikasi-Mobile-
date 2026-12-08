@@ -8,17 +8,18 @@ class StatefulPage extends StatefulWidget {
 }
 
 class _StatefulPageState extends State<StatefulPage> {
-  double _ukuranTeks = 16.0;
+  double _textSize = 18.0;
+  int _jumlahBuku = 1;
 
   void _perbesarTeks() {
     setState(() {
-      _ukuranTeks += 4.0;
+      _textSize = _textSize == 18.0 ? 32.0 : 18.0;
     });
   }
 
-  void _resetTeks() {
+  void _tambahBuku() {
     setState(() {
-      _ukuranTeks = 16.0;
+      _jumlahBuku++;
     });
   }
 
@@ -34,29 +35,32 @@ class _StatefulPageState extends State<StatefulPage> {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Text(
-              'Ukuran Teks: ${_ukuranTeks.toInt()}',
+              'Hello World!',
               style: TextStyle(
-                fontSize: _ukuranTeks,
+                fontSize: _textSize,
                 fontWeight: FontWeight.bold,
               ),
             ),
-            const SizedBox(height: 24),
-            Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                ElevatedButton(
-                  onPressed: _perbesarTeks,
-                  child: const Text('Perbesar Teks'),
-                ),
-                const SizedBox(width: 12),
-                OutlinedButton(
-                  onPressed: _resetTeks,
-                  child: const Text('Reset'),
-                ),
-              ],
+            const SizedBox(height: 12),
+            ElevatedButton(
+              onPressed: _perbesarTeks,
+              child: Text(
+                _textSize == 18.0 ? 'Perbesar Teks' : 'Kecilkan Teks',
+              ),
+            ),
+            const Divider(height: 48, indent: 40, endIndent: 40),
+            Text(
+              'Buku yang dibaca : $_jumlahBuku',
+              style: const TextStyle(fontSize: 28),
+              textAlign: TextAlign.center,
             ),
           ],
         ),
+      ),
+      floatingActionButton: FloatingActionButton(
+        onPressed: _tambahBuku,
+        tooltip: 'Tambah Buku',
+        child: const Icon(Icons.add),
       ),
     );
   }

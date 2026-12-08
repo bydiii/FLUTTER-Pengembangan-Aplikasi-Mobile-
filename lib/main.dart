@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import 'stateless_page.dart';
 import 'stateful_page.dart';
 import 'detail_wisata_page.dart';
+import 'listview_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -55,7 +56,7 @@ class MenuUtama extends StatelessWidget {
                   },
                   child: const Text('1. Stateless Widget'),
                 ),
-                const SizedBox(height: 16),
+                const SizedBox(height: 14),
                 ElevatedButton(
                   onPressed: () {
                     Navigator.push(
@@ -67,7 +68,7 @@ class MenuUtama extends StatelessWidget {
                   },
                   child: const Text('2. Stateful Widget'),
                 ),
-                const SizedBox(height: 16),
+                const SizedBox(height: 14),
                 ElevatedButton(
                   onPressed: () {
                     Navigator.push(
@@ -78,6 +79,18 @@ class MenuUtama extends StatelessWidget {
                     );
                   },
                   child: const Text('3. Latihan 1: Detail Tempat Wisata'),
+                ),
+                const SizedBox(height: 14),
+                ElevatedButton(
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => const ListViewPage(),
+                      ),
+                    );
+                  },
+                  child: const Text('4. ListView.builder'),
                 ),
               ],
             ),
